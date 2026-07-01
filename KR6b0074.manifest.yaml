@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6b0074/v1
+canonical_location: https://kanripo.org/bkk/KR6b0074/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 譬喻經
+  identifiers:
+    alt_id:
+    - T04n0217
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T04/T04n0217.xml
+    old_id: T04n0217
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6b0074_000.yaml, hash: 'sha256:c7da2e8da7c10f0575c7e0e7186aeced806dfa8132ddff11125eeded2c91c1a0'}
+  - {seq: 1, filename: KR6b0074_001.yaml, hash: 'sha256:785c112dbe84875d82f803ba4530fc288b629ebe204d21522f11e37dcfab7f10'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6b0074_001.markers.yaml, hash: 'sha256:0a7a88b67081c21eac52449e2cf4e20455a7c6a0d2a8e547af70c291f428126b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6b0074_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 479
+  label: 佛說譬喻經
+  type: juan
+  level: 1
+hash: sha256:f2239bdfa8b33acd86076b901a07affd283a94264294e2d4dfd9f83a9fd39c15
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

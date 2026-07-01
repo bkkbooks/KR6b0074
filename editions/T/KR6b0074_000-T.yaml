@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6b0074/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 譬喻經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T04/T04n0217.xml
+    old_id: T04n0217
+hash: sha256:c7da2e8da7c10f0575c7e0e7186aeced806dfa8132ddff11125eeded2c91c1a0
