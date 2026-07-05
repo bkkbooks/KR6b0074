@@ -18,7 +18,6 @@ markers:
   - {type: variant, offset: 21, length: 1, content: 伐, 明: 筏}
   - {type: line-break, offset: 25, content: '', id: KR6b0074_T_001-0801b07, ed: T, 'n': 0801b07}
   - {type: punctuation, offset: 30, content: 。, id: KR6b0074_T_001-bkkpn3}
-  - {type: substitution, offset: 36, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 38, content: ，, id: KR6b0074_T_001-bkkpn4}
   - {type: line-break, offset: 42, content: '', id: KR6b0074_T_001-0801b08, ed: T, 'n': 0801b08}
   - {type: punctuation, offset: 43, content: ：, id: KR6b0074_T_001-bkkpn5}
@@ -180,7 +179,6 @@ markers:
   - {type: xml-element, offset: 463, content: '', id: pT04p0801c0803_end, name: p, role: close, attrs: {'xml:id': pT04p0801c0803, 'cb:place': inline}}
   - {type: xml-element, offset: 463, content: '', id: pT04p0801c0904, name: p, role: open, attrs: {'xml:id': pT04p0801c0904, 'cb:place': inline}}
   - {type: variant, offset: 469, length: 1, content: 大, 明: 天}
-  - {type: substitution, offset: 470, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 471, content: ，, id: KR6b0074_T_001-bkkpn114}
   - {type: punctuation, offset: 475, content: ，, id: KR6b0074_T_001-bkkpn115}
   - {type: line-break, offset: 476, content: '', id: KR6b0074_T_001-0801c10, ed: T, 'n': 0801c10}
@@ -188,4 +186,4 @@ markers:
   - {type: xml-element, offset: 479, content: '', id: pT04p0801c0904_end, name: p, role: close, attrs: {'xml:id': pT04p0801c0904, 'cb:place': inline}}
   - {type: line-break, offset: 479, content: '', id: KR6b0074_T_001-0801c11, ed: T, 'n': 0801c11}
   back: []
-hash: sha256:0a7a88b67081c21eac52449e2cf4e20455a7c6a0d2a8e547af70c291f428126b
+hash: sha256:5788513292aaa750a36bb7bdff5042227b4cdb9c0d6dca6bbe25b6d1f1f895b9
